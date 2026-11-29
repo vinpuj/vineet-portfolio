@@ -12,19 +12,18 @@ export function mountResearch(el) {
           { class: 'domain' },
           h('h3', { class: 'domain-name' }, d.name),
           h('p', { class: 'domain-scope' }, d.scope),
-          h('ul', { class: 'chips', 'aria-label': `${d.name} topics` }, d.questions.map((q) => h('li', { class: 'chip chip-plain' }, q))),
-          h('p', { class: 'domain-status' }, 'Outline')
+          h('ul', { class: 'chips', 'aria-label': `${d.name} topics` }, d.questions.map((q) => h('li', { class: 'chip chip-plain' }, q)))
         )
       )
     ),
     h(
       'div',
       { class: 'outlines' },
-      h('h3', { class: 'outlines-title' }, 'Write-ups in outline'),
+      h('h3', { class: 'outlines-title' }, 'Planned write-ups'),
       h(
         'ul',
         { class: 'outline-list' },
-        OUTLINES.map((o) => h('li', { class: 'outline' }, h('span', { class: 'outline-title' }, o.title), h('span', { class: 'outline-meta' }, `${o.domain} · Not published`)))
+        OUTLINES.map((o) => h('li', { class: 'outline' }, h('span', { class: 'outline-title' }, o.title), h('span', { class: 'outline-meta' }, o.domain)))
       )
     )
   );

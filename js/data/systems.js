@@ -34,7 +34,7 @@ export const SYSTEMS = [
     ],
     outcomes: [
       { metric: '0 → 1 → scale', text: 'Two enterprise SaaS products' },
-      { text: 'Measurable improvements in platform accuracy, reliability and enterprise readiness. Figures are not published here.' },
+      { text: 'Measurable improvements in platform accuracy, reliability and enterprise readiness.' },
     ],
   },
   {
@@ -93,7 +93,7 @@ export const SYSTEMS = [
       'Connected API capabilities, marketplace adoption and developer engagement into one platform strategy',
     ],
     outcomes: [
-      { text: 'Improved developer and marketplace adoption. Figures are not published here.' },
+      { text: 'Improved developer and marketplace adoption.' },
       { text: 'Raised self-service, usability and customer and partner satisfaction for NetScaler and Desktop-as-a-Service.' },
     ],
     evidence: {

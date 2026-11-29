@@ -7,7 +7,6 @@ import { mountAbout, mountContact } from './components/about.js';
 import { mountGame } from './components/game.js';
 import { mountNav } from './components/nav.js';
 import { LAB_NOTE } from './data/lab.js';
-import { RESEARCH_NOTE } from './data/research.js';
 
 const $ = (sel) => document.querySelector(sel);
 
@@ -15,7 +14,6 @@ mountTopology($('#topology'));
 mountSystems($('#systems-mount'));
 $('#lab-note').textContent = LAB_NOTE;
 mountLab($('#lab-mount'));
-$('#research-note').textContent = RESEARCH_NOTE;
 mountResearch($('#research-mount'));
 mountCareer($('#career-mount'));
 mountAbout($('#about-mount'));

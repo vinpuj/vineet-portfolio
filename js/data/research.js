@@ -1,8 +1,5 @@
-// A topic map, not a list of articles. Nothing here is published yet, and the
-// section says so. Add `href` to a note when it goes live.
-
-export const RESEARCH_NOTE =
-  'A topic map. No write-ups are published yet. Each one links here when it goes live.';
+// A topic map, not a list of articles. Nothing here is published yet. Add an
+// `href` to an entry in OUTLINES when its write-up goes live.
 
 export const DOMAINS = [
   {
