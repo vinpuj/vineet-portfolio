@@ -14,6 +14,16 @@
 .contact-row a { display: inline-flex; align-items: center; min-height: 24px; color: var(--text); }
 .contact-row a:hover { color: var(--cyan); }
 
+.gate { display: grid; gap: 8px; max-width: 460px; }
+.gate-question { font-weight: 500; }
+.gate-hint { font-size: 14px; color: var(--muted); }
+.gate-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.gate-input { flex: 1 1 140px; min-height: 44px; padding: 0 14px; font: 400 15px var(--sans); color: var(--text); background: var(--bg-1); border: 1px solid var(--line-strong); border-radius: var(--r-sm); }
+.gate-input:focus-visible { border-color: var(--cyan); }
+.gate-status { min-height: 22px; font-size: 14px; color: var(--cyan); }
+.gate-number { font: 500 18px/1.4 var(--mono); }
+.gate-note { color: var(--muted); }
+
 @media (max-width: 720px) {
   .about-main, .about-lists { grid-template-columns: 1fr; }
   .contact-row { grid-template-columns: 1fr; gap: 6px; }

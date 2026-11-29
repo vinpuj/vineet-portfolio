@@ -1,5 +1,6 @@
 import { h } from '../util.js';
 import { ABOUT, CONTACT } from '../data/site.js';
+import { phoneGate } from './phone-gate.js';
 
 const COUNT_KEY = 'pm-visit-count';
 
@@ -68,7 +69,7 @@ export function mountContact(el) {
           'div',
           { class: 'contact-row' },
           h('dt', {}, c.label),
-          h('dd', {}, h('a', { href: c.href, target: c.external ? '_blank' : null, rel: c.external ? 'noopener' : null }, c.value, c.external && h('span', { class: 'sr-only' }, ' (opens in a new tab)')))
+          h('dd', {}, c.gate ? phoneGate() : h('a', { href: c.href, target: c.external ? '_blank' : null, rel: c.external ? 'noopener' : null }, c.value, c.external && h('span', { class: 'sr-only' }, ' (opens in a new tab)')))
         )
       )
     )
