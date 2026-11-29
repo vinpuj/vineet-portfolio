@@ -6,13 +6,11 @@ import { mountCareer } from './components/career.js';
 import { mountAbout, mountContact } from './components/about.js';
 import { mountGame } from './components/game.js';
 import { mountNav } from './components/nav.js';
-import { LAB_NOTE } from './data/lab.js';
 
 const $ = (sel) => document.querySelector(sel);
 
 mountTopology($('#topology'));
 mountSystems($('#systems-mount'));
-$('#lab-note').textContent = LAB_NOTE;
 mountLab($('#lab-mount'));
 mountResearch($('#research-mount'));
 mountCareer($('#career-mount'));

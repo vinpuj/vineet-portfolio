@@ -1,9 +1,6 @@
 // Conceptual explorations. These are design thinking, not descriptions of shipped
 // systems or of any employer's architecture. No figures, no claims of scale.
 
-export const LAB_NOTE =
-  'Conceptual explorations. They are design thinking, not descriptions of systems I shipped or of any employer’s architecture.';
-
 export const LAB = [
   {
     id: 'control-plane',
