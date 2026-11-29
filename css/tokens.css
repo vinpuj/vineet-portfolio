@@ -1,0 +1,29 @@
+/* Design tokens. Text colors were checked against --bg and --bg-1 for 4.5:1. */
+:root {
+  color-scheme: dark;
+
+  --bg: #090c12;
+  --bg-1: #0e121a;
+  --bg-2: #141a26;
+
+  --line: rgba(148, 163, 184, 0.16);
+  --line-strong: rgba(148, 163, 184, 0.32);
+
+  --text: #e8ebf1;
+  --muted: #9ba5b7;
+
+  --blue: #7aa2ff;
+  --cyan: #56d6f2;
+
+  --sans: "Geist", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+
+  --maxw: 1120px;
+  --gutter: clamp(20px, 4vw, 40px);
+  --header-h: 64px;
+  --section-y: clamp(72px, 10vw, 128px);
+}

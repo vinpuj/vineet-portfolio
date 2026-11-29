@@ -1,0 +1,113 @@
+/* ── Systems ─────────────────────────────────────────────── */
+.tabs { display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); align-items: start; }
+.tablist { display: grid; gap: 2px; position: sticky; top: calc(var(--header-h) + 24px); }
+.tab {
+  display: grid; gap: 4px; text-align: left; cursor: pointer; width: 100%;
+  padding: 12px 14px; background: transparent; border: 0; border-left: 2px solid var(--line);
+  color: var(--muted); border-radius: 0 var(--r-sm) var(--r-sm) 0;
+}
+.tab:hover { color: var(--text); background: var(--bg-1); }
+.tab[aria-selected="true"] { color: var(--text); background: var(--bg-1); border-left-color: var(--cyan); }
+.tab-name { font: 500 15px/1.3 var(--sans); }
+.tab-sub { font: 400 12px/1.3 var(--mono); color: var(--muted); }
+.tabpanel:focus-visible { outline-offset: 6px; }
+
+.case-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 12px 24px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+.case-title { font: 600 clamp(22px, 2.6vw, 28px)/1.2 var(--sans); letter-spacing: -.02em; }
+.case-meta { margin-top: 6px; color: var(--muted); font: 400 13px/1.4 var(--mono); }
+.case-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); padding-block: 28px; }
+.case-col { display: grid; gap: 28px; align-content: start; }
+.field p { color: var(--text); }
+
+.stack { display: grid; gap: 14px; }
+.stack-layer { position: relative; display: grid; grid-template-columns: 112px 1fr; gap: 12px; align-items: start; padding: 12px; background: var(--bg-1); border: 1px solid var(--line); border-radius: var(--r-md); }
+.stack-layer + .stack-layer::before { content: ""; position: absolute; left: 24px; top: -14px; height: 14px; width: 1px; background: var(--line-strong); }
+.stack-name { font: 500 11px/1.5 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
+.stack-items { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.case-foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); padding-top: 28px; border-top: 1px solid var(--line); align-items: start; }
+.outcomes { display: grid; gap: 14px; }
+.outcome { color: var(--muted); }
+.outcome.has-metric { display: grid; gap: 2px; color: var(--text); }
+.metric { font: 500 26px/1.1 var(--mono); color: var(--cyan); letter-spacing: -.02em; }
+.evidence img { border: 1px solid var(--line-strong); border-radius: var(--r-md); }
+.evidence figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
+
+/* ── Architecture Lab ────────────────────────────────────── */
+.lab-item { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); padding-block: 44px; border-top: 1px solid var(--line); }
+.lab-item:first-child { border-top: 0; padding-top: 0; }
+.lab-index { display: flex; align-items: center; gap: 14px; font: 500 12px/1 var(--mono); color: var(--muted); }
+.lab-title { margin-top: 16px; font: 600 24px/1.2 var(--sans); letter-spacing: -.02em; }
+.lab-thesis { margin: 12px 0 20px; color: var(--muted); }
+.lab-question { margin-top: 24px; display: grid; gap: 6px; color: var(--text); }
+.lab-q-label { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
+.lab-diagram { align-self: center; padding: 24px; background: var(--bg-1); border: 1px dashed var(--line-strong); border-radius: var(--r-lg); }
+
+.dg-box { display: inline-flex; flex-direction: column; gap: 2px; padding: 8px 12px; background: var(--bg-2); border: 1px solid var(--line-strong); border-radius: var(--r-sm); font: 500 13px/1.3 var(--sans); }
+.dg-box small { font: 400 11.5px/1.3 var(--mono); color: var(--muted); }
+.dg-lanes { display: grid; gap: 20px; }
+.dg-lane { display: grid; gap: 10px; position: relative; }
+.dg-lane + .dg-lane::before { content: ""; position: absolute; left: 20px; top: -20px; height: 20px; width: 1px; background: var(--blue); }
+.dg-lane-name { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--blue); }
+.dg-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.dg-pipe { display: flex; flex-direction: column; align-items: flex-start; }
+.dg-step { display: flex; flex-direction: column; align-items: flex-start; }
+.dg-step:not(:last-child)::after { content: ""; width: 1px; height: 16px; margin-left: 20px; background: var(--blue); }
+.dg-formula { display: grid; gap: 14px; }
+.dg-lhs { font: 500 13px/1 var(--mono); color: var(--blue); }
+.dg-frac { display: grid; gap: 12px; justify-items: start; }
+.dg-num { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-bottom: 12px; border-bottom: 1px solid var(--line-strong); }
+.dg-op { color: var(--blue); font-family: var(--mono); }
+
+/* ── Research ────────────────────────────────────────────── */
+.domains { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; }
+.domain { background: var(--bg); padding: 24px; display: grid; gap: 12px; align-content: start; }
+.domain-name { font: 600 18px/1.3 var(--sans); letter-spacing: -.01em; }
+.domain-scope { color: var(--muted); font-size: 15px; }
+.domain-status { font: 400 12px/1 var(--mono); color: var(--muted); display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; }
+.domain-status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; border: 1px solid var(--muted); }
+.outlines { margin-top: 48px; }
+.outlines-title { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.outline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.outline-title { font-weight: 500; }
+.outline-meta { font: 400 12px/1.6 var(--mono); color: var(--muted); }
+
+/* ── Career ──────────────────────────────────────────────── */
+.stages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+.stage { position: relative; padding: 28px 20px 0 0; border-top: 1px solid var(--line-strong); display: grid; gap: 10px; align-content: start; }
+.stage::before { content: ""; position: absolute; left: 0; top: -5px; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1px solid var(--muted); }
+.stage.is-current { border-top-color: var(--cyan); }
+.stage.is-current::before { background: var(--cyan); border-color: var(--cyan); }
+.stage-index { display: flex; align-items: center; gap: 10px; min-height: 24px; font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.stage-now { color: var(--cyan); border: 1px solid rgba(86, 214, 242, .45); border-radius: 999px; padding: 3px 8px; }
+.stage-name { font: 600 18px/1.25 var(--sans); letter-spacing: -.01em; }
+.stage-meta { font: 400 12px/1.4 var(--mono); color: var(--muted); }
+.stage .plain-list { font-size: 14px; color: var(--muted); }
+.stage .plain-list li { color: var(--muted); }
+.stage .link-button { justify-self: start; }
+
+@media (max-width: 1000px) {
+  .stages { grid-template-columns: 1fr; padding-left: 20px; border-left: 1px solid var(--line-strong); }
+  .stage { border-top: 0; padding: 0 0 36px 24px; }
+  .stage::before { left: -25px; top: 4px; }
+  .stage.is-current { border-top-color: transparent; }
+}
+
+@media (max-width: 900px) {
+  .tabs { grid-template-columns: 1fr; }
+  .tablist { position: static; display: flex; overflow-x: auto; gap: 4px; padding-bottom: 4px; }
+  .tab { flex: 0 0 auto; width: auto; min-width: 190px; border-left: 0; border-bottom: 2px solid var(--line); border-radius: var(--r-sm) var(--r-sm) 0 0; }
+  .tab[aria-selected="true"] { border-bottom-color: var(--cyan); }
+  .lab-item { grid-template-columns: 1fr; }
+  .domains { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .case-grid, .case-foot { grid-template-columns: 1fr; }
+  .stack-layer { grid-template-columns: 1fr; gap: 8px; }
+  .stack-layer + .stack-layer::before { left: 20px; }
+}
+
+@media (max-width: 600px) {
+  .domains { grid-template-columns: 1fr; }
+}

@@ -1,231 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vineet Pujari >>> Product Builder</title>
-  <meta name="description" content="Portfolio of Vineet Pujari >>> product builder with over a decade at Automation Anywhere, Citrix, and Dell.">
+  <title>Vineet Pujari | AI Infrastructure Product Manager</title>
+  <meta name="description" content="Vineet Pujari is a product manager building the infrastructure behind enterprise AI: agent platforms, MCP, APIs and integrations. Over a decade at Dell, Citrix and Automation Anywhere.">
+  <meta name="theme-color" content="#090c12">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Vineet Pujari | AI Infrastructure Product Manager">
+  <meta property="og:description" content="Building the infrastructure behind enterprise AI.">
+  <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/topology.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/game.css">
+  <script type="module" src="js/main.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ── Header ─────────────────────────────────────────────── -->
   <header class="site-header">
-    <nav>
-      <a href="#top" class="logo-link">
-        <span class="logo-mark">V</span>
-        <span class="logo-name">Vineet Pujari</span>
-      </a>
-      <div class="nav-links">
-        <a href="#work">Work</a>
-        <a href="#mockups">Mockups</a>
-        <a href="#about">About</a>
-        <a href="#writing">Writing</a>
-        <a href="#game">Play</a>
-        <a href="#contact" class="btn-hello">Say hello</a>
-      </div>
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>Vineet Pujari</a>
+      <ul class="nav-links">
+        <li><a href="#systems">Systems</a></li>
+        <li><a href="#lab">Lab</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
     </nav>
   </header>
 
-  <!-- ── Hero ───────────────────────────────────────────────── -->
-  <section id="top" class="hero">
-    <div class="hero-inner">
-      <div class="hero-content">
-        <div class="hero-text">
-          <div class="hero-badge">
-            <span class="hero-wave">&#128075;</span>
-            <span class="hero-badge-text">Hello from Bengaluru, India</span>
-          </div>
-          <h1>Hi, I'm Vineet >>> a product builder turning customer insight into enterprise products that <span class="accent">scale</span>.</h1>
-          <p class="hero-sub">Over a decade of product work across Dell, Citrix & Automation Anywhere >>> Currently building agentic AI and enterprise automation platform, with deep technical fluency from MCP architecture to multi-agent systems. Former founder.</p>
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Infrastructure Product Manager</p>
+          <h1 id="hero-title">Building the infrastructure behind enterprise&nbsp;AI.</h1>
+          <p class="hero-sub">I manage the platform layer where agents, APIs and enterprise systems meet: MCP, OAuth, events and connectors, from the Cloud Service to private cloud and datacenter.</p>
           <div class="hero-actions">
-            <a href="#work" class="btn-primary">See my work</a>
-            <a href="#contact" class="btn-outline">Get in touch</a>
-           <!-- <span class="avail-pill">
-              <span class="avail-dot"></span>
-              Open to new opportunities
-            </span> -->
+            <a class="btn btn-primary" href="#systems">See the systems</a>
+            <a class="btn btn-secondary" href="#contact">Get in touch</a>
           </div>
+          <p class="hero-meta">Associate Director at Automation Anywhere. Previously Citrix and Dell.</p>
         </div>
-        <div class="hero-photo" id="hero-photo">
-          <img src="vineet.jpg" alt="Vineet Pujari">
-          <span class="visit-counter" id="visit-counter"></span>
-        </div>
+        <div id="topology" class="topology"></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── Work ───────────────────────────────────────────────── -->
-  <section id="work" class="section">
-    <div class="section-top" style="margin-bottom:8px">
-      <div>
-        <span class="section-label">Selected work</span>
-        <h2 class="section-heading">Things I've built.</h2>
+    <section id="systems" class="section" aria-labelledby="systems-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Shipped work</p>
+          <h2 id="systems-title">Systems I’ve built</h2>
+          <p class="lede">Six systems across three companies. Each one lists who it served, the problem, the architecture, what I owned and what changed. Where a figure was never published, it says so.</p>
+        </header>
+        <div id="systems-mount"></div>
       </div>
-      <span class="work-counter" id="work-counter">10 / 10</span>
-    </div>
+    </section>
 
-    <div class="filter-bar">
-      <button class="filter-chip active" data-filter="all">All</button>
-      <button class="filter-chip" data-filter="ai">AI &amp; agents</button>
-      <button class="filter-chip" data-filter="platform">Platform</button>
-      <button class="filter-chip" data-filter="founder">Founder</button>
-    </div>
-
-    <div class="work-grid" id="work-grid"></div>
-  </section>
-
-  <!-- ── Mockups ────────────────────────────────────────────── -->
-  <section id="mockups" class="section">
-    <div class="section-top" style="margin-bottom:30px">
-      <div>
-        <span class="section-label">A closer look</span>
-        <h2 class="section-heading">Product mockups.</h2>
+    <section id="lab" class="section" aria-labelledby="lab-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Architecture Lab</p>
+          <h2 id="lab-title">How I think about agent infrastructure</h2>
+          <p id="lab-note" class="lede"></p>
+        </header>
+        <div id="lab-mount"></div>
       </div>
-    </div>
-    <div class="mockups-grid" id="mockups-grid"></div>
-  </section>
+    </section>
 
-  <!-- ── About ──────────────────────────────────────────────── -->
-  <section id="about" class="section">
-    <div class="about-card">
-      <span class="section-label">A bit about me</span>
-      <div class="about-grid">
-        <p class="about-quote">I build enterprise products from concept to launch >>> leading large, cross-functional teams across product, marketing, and GTM, with the customer's voice at the center.</p>
-        <div>
-          <p class="about-body">A product builder with over a decade at Dell, Citrix, and Automation Anywhere, taking enterprise SaaS products from 0-to-1-to-10. Deep, hands-on fluency across the AI/ML stack >>> agentic flows, LLM architectures, MCP, multi-agent systems and connector development. I also co-founded a handmade chocolate gifting business in Bengaluru.</p>
-          <div class="about-cols">
-            <div>
-              <h6>What I do</h6>
-              <div class="about-list">
-                <span>Agentic AI &amp; automation</span>
-                <span>Platform &amp; integrations</span>
-                <span>GTM &amp; dev evangelism</span>
-                <span>0→1→10 products</span>
-              </div>
-            </div>
-            <div>
-              <h6>Also fluent in</h6>
-              <div class="about-chips">
-                <span class="about-chip">MCP &amp; multi-agent systems</span>
-                <span class="about-chip">LLM architectures</span>
-                <span class="about-chip">Connector development</span>
-                <span class="about-chip">Product marketing</span>
-                <span class="about-chip">Battlecards</span>
-                <span class="about-chip">Customer success</span>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section id="research" class="section" aria-labelledby="research-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Research</p>
+          <h2 id="research-title">A knowledge base in progress</h2>
+          <p id="research-note" class="lede"></p>
+        </header>
+        <div id="research-mount"></div>
       </div>
-    </div>
-    <div class="logos-strip">
-      <h6>Where I've made an impact</h6>
-      <div class="logos-row">
-        <span>Automation Anywhere</span>
-        <span>Citrix</span>
-        <span>Dell</span>
-        <span>Twenty Hampers</span>
+    </section>
+
+    <section id="career" class="section" aria-labelledby="career-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Career evolution</p>
+          <h2 id="career-title">From enterprise systems to agent infrastructure</h2>
+          <p class="lede">Five stages. Stages at the same employer share that employer’s dates.</p>
+        </header>
+        <div id="career-mount"></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ── Writing ────────────────────────────────────────────── -->
-  <section id="writing" class="section">
-    <div class="section-top" style="margin-bottom:28px">
-      <div>
-        <span class="section-label">Writing</span>
-        <h2 class="section-heading" style="font-size:clamp(32px,4.4vw,56px)">From the blog.</h2>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">The short version</h2>
+        </header>
+        <div id="about-mount"></div>
       </div>
-    </div>
+    </section>
 
-    <div class="blog-grid" id="blog-grid"></div>
-  </section>
-
-  <!-- ── Contact ────────────────────────────────────────────── -->
-  <section id="contact" class="section">
-    <div class="contact-card">
-      <div class="contact-circle"></div>
-      <div class="contact-inner">
-        <span class="section-label">Let's talk</span>
-        <h2 class="contact-heading">Let's build something that scales.</h2>
-        <p class="contact-sub">Always up for a conversation about product, automation, and going from zero to launch. Email or call >>> I'll get back within a day.</p>
-        <div class="contact-buttons">
-          <a href="mailto:vinpuj@gmail.com" class="btn-email">Email</a>
-          <a href="tel:+919980911911" class="btn-contact-outline">Phone</a>
-          <a href="https://www.linkedin.com/in/vineetpujari" target="_blank" rel="noopener" class="btn-contact-outline">LinkedIn</a>
-          <a href="https://github.com/vinpuj" target="_blank" rel="noopener" class="btn-contact-outline">GitHub</a>
-          <a href="https://x.com/vineetpujari" target="_blank" rel="noopener" class="btn-contact-outline">X (Twitter)</a>
-        </div>
+    <section id="contact" class="section section-last" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let’s build something that scales</h2>
+          <p class="lede">Always up for a conversation about product, automation, and going from zero to launch. Email or call and I’ll get back within a day.</p>
+        </header>
+        <div id="contact-mount"></div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ── Chocolate Dash ─────────────────────────────────────── -->
-  <section id="game" class="section">
-    <div class="game-card">
-      <div>
-        <span class="section-label game-label">Thanks for reading</span>
-        <h2 class="game-heading">Chocolate Dash.</h2>
-        <p class="game-desc">You made it to the end of the page >>> thank you for your time. Let me repay it with a game: tap as many chocolates as you can in 30 seconds, then screenshot your score and tweet it to @vineetpujari to enter the draw for a box of my handmade chocolates.</p>
-        <div class="game-stats">
-          <div class="stat-box">
-            <div class="stat-label">Score</div>
-            <div class="stat-value" id="game-score">0</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-label">Time</div>
-            <div class="stat-value time-val" id="game-time">30s</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-label">Best</div>
-            <div class="stat-value" id="game-best">0</div>
-          </div>
-        </div>
-
-        <div id="game-intro">
-          <button class="btn-start-game" id="btn-start-game">Start game</button>
-        </div>
-        <div id="game-active-state" style="display:none">
-          <span class="game-active-label"><span class="game-active-dot"></span>Go! Tap the chocolates.</span>
-        </div>
-        <div id="game-over-state" style="display:none">
-          <p class="game-over-score" id="game-final-score"></p>
-          <div class="game-over-actions">
-            <a class="btn-tweet" id="tweet-link" href="#" target="_blank" rel="noopener">Share on X &amp; enter</a>
-            <button class="btn-play-again" id="btn-play-again">Play again</button>
-          </div>
-          <p class="game-over-hint">Screenshot your score first, then tweet it to @vineetpujari to qualify.</p>
-        </div>
-      </div>
-
-      <div class="game-board">
-        <div class="game-grid">
-          <button class="game-cell" id="cell-0"></button>
-          <button class="game-cell" id="cell-1"></button>
-          <button class="game-cell" id="cell-2"></button>
-          <button class="game-cell" id="cell-3"></button>
-          <button class="game-cell" id="cell-4"></button>
-          <button class="game-cell" id="cell-5"></button>
-          <button class="game-cell" id="cell-6"></button>
-          <button class="game-cell" id="cell-7"></button>
-          <button class="game-cell" id="cell-8"></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── Footer ─────────────────────────────────────────────── -->
-  <footer class="site-footer-wrap">
-    <div class="site-footer">
-      <span class="footer-name">Vineet Pujari</span>
-      <span class="footer-copy">&copy; 2026 &middot; Bengaluru, India</span>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p class="footer-info"><span class="footer-name">Vineet Pujari</span><span class="footer-copy">&copy; 2026 &middot; Bengaluru, India</span></p>
+      <details id="egg" class="egg">
+        <summary>Made it to the end?</summary>
+        <div id="game-mount" class="egg-body"></div>
+      </details>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <noscript>
+    <p class="noscript">This site builds its content with JavaScript. To reach me without it, write to <a href="mailto:vinpuj@gmail.com">vinpuj@gmail.com</a>.</p>
+  </noscript>
 </body>
 </html>

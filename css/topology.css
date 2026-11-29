@@ -1,0 +1,25 @@
+.topology { position: relative; width: 100%; }
+.topo { width: 100%; height: auto; display: block; }
+.topo-tall { display: none; }
+
+.topo-node rect { fill: var(--bg-2); stroke: var(--line-strong); }
+.topo-node text { fill: var(--text); font: 500 13px var(--sans); }
+.topo-actor circle { fill: var(--blue); }
+.topo-service circle { fill: var(--cyan); }
+.topo-system circle { fill: var(--muted); }
+
+.topo-box { fill: none; stroke: var(--line-strong); stroke-dasharray: 4 4; }
+.topo-title { fill: var(--muted); font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.topo-runtime { fill: rgba(86, 214, 242, .06); stroke: rgba(86, 214, 242, .4); }
+.topo-runtime-label { fill: var(--cyan); font: 500 12px var(--mono); }
+
+/* Dashes drift along each path to show direction. Static under reduced motion. */
+.topo-edge { fill: none; stroke: rgba(122, 162, 255, .55); stroke-width: 1.2; stroke-dasharray: 3 7; animation: topo-flow 2.4s linear infinite; }
+@keyframes topo-flow { to { stroke-dashoffset: -20; } }
+
+.topo-caption { margin-top: 12px; font: 400 12px/1 var(--mono); color: var(--muted); }
+
+@media (max-width: 640px) {
+  .topo-wide { display: none; }
+  .topo-tall { display: block; max-width: 380px; }
+}
