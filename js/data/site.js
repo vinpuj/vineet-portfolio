@@ -46,7 +46,7 @@ export const TWITTER_HANDLE = 'vineetpujari';
 // security: the answer space is tiny and the code is public.
 export const PHONE_GATE = {
   question: 'Quick question first: which iPhone does Vineet still carry?',
-  hint: 'It launched in 2015, and there is an S in its name.',
+  hint: 'It launched in 2015.',
   salt: "wwHAI5Y/7sKHVj9bf8jI6w==",
   iv: "Q/s4qKKB6C5RHaKp",
   iterations: 150000,
