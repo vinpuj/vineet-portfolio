@@ -61,7 +61,6 @@ export const SYSTEMS = [
     evidence: {
       src: 'mockups/mock-automation360.jpg',
       alt: 'Automation Anywhere Cloud Service product page',
-      caption: 'Public Cloud Service page, current state.',
     },
   },
   {
@@ -99,7 +98,6 @@ export const SYSTEMS = [
     evidence: {
       src: 'mockups/mock-citrix.jpg',
       alt: 'Citrix developer documentation home page',
-      caption: 'Citrix developer documentation today. The original developer.citrix.com portal is no longer reachable.',
     },
   },
   {
@@ -121,7 +119,6 @@ export const SYSTEMS = [
     evidence: {
       src: 'mockups/mock-dell.jpg',
       alt: 'Dell Technologies partner portal home page',
-      caption: 'Current Dell partner portal, shown for context. partnerdirect.dell.com no longer resolves to a portal.',
     },
   },
   {

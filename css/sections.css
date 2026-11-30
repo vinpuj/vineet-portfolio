@@ -31,7 +31,6 @@
 .outcome.has-metric { display: grid; gap: 2px; color: var(--text); }
 .metric { font: 500 26px/1.1 var(--mono); color: var(--cyan); letter-spacing: -.02em; }
 .evidence img { border: 1px solid var(--line-strong); border-radius: var(--r-md); }
-.evidence figcaption { margin-top: 10px; font-size: 13px; color: var(--muted); }
 
 /* ── Architecture Lab ────────────────────────────────────── */
 .lab-item { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); padding-block: 44px; border-top: 1px solid var(--line); }

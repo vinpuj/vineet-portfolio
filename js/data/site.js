@@ -17,7 +17,7 @@ export const ABOUT = {
   narrative: [
     'I am a product manager in Bengaluru working on the platform layer that lets enterprises run AI agents against the systems they already have.',
     'Over a decade at Dell, Citrix and Automation Anywhere, from regulated commerce and partner platforms, to developer platforms, to agentic automation.',
-    'I also co-founded Twenty Hampers, a gifting business in Bengaluru (2016 — 2019) that partnered with Dunzo, Swiggy and Zomato and grew 10% year on year.',
+    'I also co-founded Twenty Hampers, a gifting business in Bengaluru (2016 — 2021) that partnered with Dunzo, Swiggy and Zomato and grew 10% year on year.',
   ],
   focus: ['Agentic AI and automation', 'Platform and integrations', 'GTM and developer evangelism', '0 → 1 → scale products'],
   fluent: [

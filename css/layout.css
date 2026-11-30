@@ -52,13 +52,16 @@
 .egg[open] { grid-column: 1 / -1; grid-row: 2; justify-self: stretch; }
 .egg summary {
   list-style: none; cursor: pointer; width: max-content; margin-left: auto;
-  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 4px;
-  font: 400 13px/1 var(--mono); color: var(--muted);
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 18px;
+  font: 500 15px/1 var(--sans); color: var(--text);
+  border: 1px solid var(--line-strong); border-radius: 999px; background: var(--bg-1);
+  transition: border-color .15s ease, background-color .15s ease;
 }
 .egg summary::-webkit-details-marker { display: none; }
-.egg summary::before { content: ""; width: 6px; height: 6px; border-radius: 1px; background: #b57a4b; }
-.egg summary:hover { color: var(--text); }
-.egg[open] summary { color: var(--text); }
+.egg summary::before { content: ""; width: 10px; height: 10px; border-radius: 2px; background: #c98a57; }
+.egg summary::after { content: "+"; font: 500 16px/1 var(--mono); color: var(--muted); }
+.egg[open] summary::after { content: "−"; }
+.egg summary:hover { border-color: var(--text); background: var(--bg-2); }
 .egg-body { margin-top: 16px; }
 
 @media (max-width: 960px) {

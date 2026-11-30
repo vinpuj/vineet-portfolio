@@ -27,8 +27,7 @@ function evidence(e) {
   return h(
     'figure',
     { class: 'evidence' },
-    h('img', { src: e.src, alt: e.alt, width: 1280, height: 800, loading: 'lazy', decoding: 'async' }),
-    h('figcaption', {}, e.caption)
+    h('img', { src: e.src, alt: e.alt, width: 1280, height: 800, loading: 'lazy', decoding: 'async' })
   );
 }
 
